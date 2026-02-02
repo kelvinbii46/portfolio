@@ -1,0 +1,158 @@
+/* Page basics */
+body {
+    background-color: rgb(153, 0, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+/* Headings */
+h1 {
+    color: blue;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: red;
+    margin-bottom: 10px;
+}
+
+/* Text */
+p {
+    color: #000;
+    margin-bottom: 15px;
+}
+
+/* Form styling */
+form {
+    background: rgb(255, 255, 255);
+    padding: 10px;
+    max-width: 400px;
+    border-radius: 5px;
+}
+
+/* Inputs */
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+/* Button */
+button {
+    background-color: #007BFF;
+    color: rgb(213, 192, 255);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+h1{text-align: center;}
+h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+h3, h4 {
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+p, ul {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+body {
+    background-color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px 20px; /* more top/bottom padding */
+}
+.flex-row {
+    display: flex;
+    gap: 40px; /* space between the two boxes */
+}
+
+.flex-row > div {
+    flex: 1; /* equal width for About Me and Skills */
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+}
+.flex-row:last-of-type {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.flex-row:last-of-type > div {
+    flex: 1;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+}
+@media (max-width: 768px) {
+    .flex-row {
+        flex-direction: column;
+    }
+
+    .flex-row > div {
+        margin-bottom: 20px;
+    }
+}
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    input, textarea {
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+.about-me {
+    background-color: #e0f7fa; /* light blue */
+}
+
+.skills {
+    background-color: #fff3e0; /* light orange */
+}
+
+.contact {
+    background-color: #f1f8e9; /* light green */
+}
+
+.education {
+    background-color: #fce4ec; /* light pink */
+}
+a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button {
+    transition: background 0.3s;
+}
+img {
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+    max-width: 200px;
+}
